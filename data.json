@@ -548,12 +548,12 @@
      "code": "RWF",
      "ucode": "3443",
      "name": "小型創意期貨",
-     "ratio": 0.3038,
+     "ratio": 0.2025,
      "kind": "mini",
      "mult": 100,
      "price": 5570.0,
      "volume": 3832,
-     "margin": 169217,
+     "margin": 112793,
      "currency": "TWD"
     },
     {
@@ -1772,12 +1772,12 @@
      "code": "JBF",
      "ucode": "3443",
      "name": "創意期貨",
-     "ratio": 0.3038,
+     "ratio": 0.2025,
      "kind": "stock",
      "mult": 2000,
      "price": 5570.0,
      "volume": 291,
-     "margin": 3384332,
+     "margin": 2255850,
      "currency": "TWD"
     },
     {
@@ -3797,7 +3797,7 @@
      "currency": "TWD"
     }
    ],
-   "update": "2026/11/30",
+   "update": "2026/12/01",
    "price_date": "2026/11/30",
    "matched": 301
   },
@@ -4107,7 +4107,7 @@
      "currency": "TWD"
     }
    ],
-   "update": "2026/11/30",
+   "update": "2026/12/01",
    "search_id": "etfSearch",
    "clear_id": "etfClear",
    "noresult_id": "etfNoResult"
@@ -6111,6 +6111,6 @@
    "error": null
   }
  ],
- "generated_at": "2026-12-01 00:36 UTC",
- "generated_tw": "2026-12-01 08:36"
+ "generated_at": "2026-12-01 13:11 UTC",
+ "generated_tw": "2026-12-01 21:11"
 }
