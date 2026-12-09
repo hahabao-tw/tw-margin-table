@@ -392,12 +392,12 @@
      "code": "KBF",
      "ucode": "6213",
      "name": "聯茂期貨",
-     "ratio": 0.21600000000000003,
+     "ratio": 0.43200000000000005,
      "kind": "stock",
      "mult": 2000,
      "price": 514.0,
      "volume": 7377,
-     "margin": 222048,
+     "margin": 444096,
      "currency": "TWD"
     },
     {
@@ -572,12 +572,12 @@
      "code": "RGF",
      "ucode": "3653",
      "name": "小型健策期貨",
-     "ratio": 0.43200000000000005,
+     "ratio": 0.21600000000000003,
      "kind": "mini",
      "mult": 100,
      "price": 4855.0,
      "volume": 4571,
-     "margin": 209736,
+     "margin": 104868,
      "currency": "TWD"
     },
     {
@@ -2024,12 +2024,12 @@
      "code": "NGF",
      "ucode": "3691",
      "name": "碩禾期貨",
-     "ratio": 0.405,
+     "ratio": 0.2025,
      "kind": "stock",
      "mult": 2000,
      "price": 129.5,
      "volume": 199,
-     "margin": 104895,
+     "margin": 52448,
      "currency": "TWD"
     },
     {
@@ -2432,12 +2432,12 @@
      "code": "JMF",
      "ucode": "3653",
      "name": "健策期貨",
-     "ratio": 0.43200000000000005,
+     "ratio": 0.21600000000000003,
      "kind": "stock",
      "mult": 2000,
      "price": 4875.0,
      "volume": 65,
-     "margin": 4212000,
+     "margin": 2106000,
      "currency": "TWD"
     },
     {
@@ -3797,7 +3797,7 @@
      "currency": "TWD"
     }
    ],
-   "update": "2026/12/07",
+   "update": "2026/12/09",
    "price_date": "2026/12/08",
    "matched": 301
   },
@@ -4107,7 +4107,7 @@
      "currency": "TWD"
     }
    ],
-   "update": "2026/12/07",
+   "update": "2026/12/09",
    "search_id": "etfSearch",
    "clear_id": "etfClear",
    "noresult_id": "etfNoResult"
@@ -6111,6 +6111,6 @@
    "error": null
   }
  ],
- "generated_at": "2026-12-08 22:46 UTC",
- "generated_tw": "2026-12-09 06:46"
+ "generated_at": "2026-12-09 08:41 UTC",
+ "generated_tw": "2026-12-09 16:41"
 }
