@@ -1328,12 +1328,12 @@
      "code": "ROF",
      "ucode": "6245",
      "name": "立端期貨",
-     "ratio": 0.135,
+     "ratio": 0.2025,
      "kind": "stock",
      "mult": 2000,
      "price": 120.5,
      "volume": 655,
-     "margin": 32535,
+     "margin": 48802,
      "currency": "TWD"
     },
     {
@@ -3797,7 +3797,7 @@
      "currency": "TWD"
     }
    ],
-   "update": "2026/12/10",
+   "update": "2026/12/11",
    "price_date": "2026/12/10",
    "matched": 301
   },
@@ -4105,9 +4105,33 @@
      "volume": 0,
      "margin": 14000,
      "currency": "TWD"
+    },
+    {
+     "code": "VXF",
+     "ucode": "00981A",
+     "name": "主動統一台股增長ETF期貨",
+     "ratio": null,
+     "kind": "etf",
+     "mult": 10000,
+     "price": null,
+     "volume": 0,
+     "margin": 41000,
+     "currency": "TWD"
+    },
+    {
+     "code": "VYF",
+     "ucode": "00991A",
+     "name": "主動復華未來50ETF期貨",
+     "ratio": null,
+     "kind": "etf",
+     "mult": 10000,
+     "price": null,
+     "volume": 0,
+     "margin": 26000,
+     "currency": "TWD"
     }
    ],
-   "update": "2026/12/10",
+   "update": "2026/12/11",
    "search_id": "etfSearch",
    "clear_id": "etfClear",
    "noresult_id": "etfNoResult"
@@ -6111,6 +6135,6 @@
    "error": null
   }
  ],
- "generated_at": "2026-12-11 04:58 UTC",
- "generated_tw": "2026-12-11 12:58"
+ "generated_at": "2026-12-11 12:54 UTC",
+ "generated_tw": "2026-12-11 20:54"
 }
