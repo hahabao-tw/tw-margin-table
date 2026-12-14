@@ -1880,12 +1880,12 @@
      "code": "GZF",
      "ucode": "2485",
      "name": "兆赫期貨",
-     "ratio": 0.3038,
+     "ratio": 0.2025,
      "kind": "stock",
      "mult": 2000,
      "price": 33.2,
      "volume": 303,
-     "margin": 20172,
+     "margin": 13446,
      "currency": "TWD"
     },
     {
@@ -3797,7 +3797,7 @@
      "currency": "TWD"
     }
    ],
-   "update": "2026/12/11",
+   "update": "2026/12/14",
    "price_date": "2026/12/11",
    "matched": 301
   },
@@ -4131,7 +4131,7 @@
      "currency": "TWD"
     }
    ],
-   "update": "2026/12/11",
+   "update": "2026/12/14",
    "search_id": "etfSearch",
    "clear_id": "etfClear",
    "noresult_id": "etfNoResult"
@@ -6135,6 +6135,6 @@
    "error": null
   }
  ],
- "generated_at": "2026-12-14 02:52 UTC",
- "generated_tw": "2026-12-14 10:52"
+ "generated_at": "2026-12-14 11:40 UTC",
+ "generated_tw": "2026-12-14 19:40"
 }
