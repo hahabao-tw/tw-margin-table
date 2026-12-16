@@ -428,12 +428,12 @@
      "code": "KBF",
      "ucode": "6213",
      "name": "聯茂期貨",
-     "ratio": 0.43200000000000005,
+     "ratio": 0.21600000000000003,
      "kind": "stock",
      "mult": 2000,
      "price": 426.5,
      "volume": 6768,
-     "margin": 368496,
+     "margin": 184248,
      "currency": "TWD"
     },
     {
@@ -1334,18 +1334,6 @@
      "price": 26.55,
      "volume": 762,
      "margin": 8602,
-     "currency": "TWD"
-    },
-    {
-     "code": "RLF",
-     "ucode": "6443",
-     "name": "元晶期貨",
-     "ratio": 0.2025,
-     "kind": "stock",
-     "mult": 2000,
-     "price": 21.75,
-     "volume": 760,
-     "margin": 8809,
      "currency": "TWD"
     },
     {
@@ -3797,9 +3785,9 @@
      "currency": "TWD"
     }
    ],
-   "update": "2026/12/15",
+   "update": "2026/12/16",
    "price_date": "2026/12/15",
-   "matched": 301
+   "matched": 300
   },
   {
    "key": "etf",
@@ -4131,7 +4119,7 @@
      "currency": "TWD"
     }
    ],
-   "update": "2026/12/15",
+   "update": "2026/12/16",
    "search_id": "etfSearch",
    "clear_id": "etfClear",
    "noresult_id": "etfNoResult"
@@ -6135,6 +6123,6 @@
    "error": null
   }
  ],
- "generated_at": "2026-12-16 05:22 UTC",
- "generated_tw": "2026-12-16 13:22"
+ "generated_at": "2026-12-16 10:39 UTC",
+ "generated_tw": "2026-12-16 18:39"
 }
