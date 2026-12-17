@@ -320,12 +320,12 @@
      "code": "QSF",
      "ucode": "8046",
      "name": "小型南電期貨",
-     "ratio": 0.22949999999999998,
+     "ratio": 0.3443,
      "kind": "mini",
      "mult": 100,
      "price": 495.5,
      "volume": 5571,
-     "margin": 11372,
+     "margin": 17060,
      "currency": "TWD"
     },
     {
@@ -848,12 +848,12 @@
      "code": "LYF",
      "ucode": "8046",
      "name": "南電期貨",
-     "ratio": 0.22949999999999998,
+     "ratio": 0.3443,
      "kind": "stock",
      "mult": 2000,
      "price": 496.0,
      "volume": 1267,
-     "margin": 227664,
+     "margin": 341546,
      "currency": "TWD"
     },
     {
@@ -1220,12 +1220,12 @@
      "code": "OVF",
      "ucode": "6274",
      "name": "台燿期貨",
-     "ratio": 0.2025,
+     "ratio": 0.3038,
      "kind": "stock",
      "mult": 2000,
      "price": 568.0,
      "volume": 695,
-     "margin": 230040,
+     "margin": 345117,
      "currency": "TWD"
     },
     {
@@ -3785,7 +3785,7 @@
      "currency": "TWD"
     }
    ],
-   "update": "2026/12/16",
+   "update": "2026/12/17",
    "price_date": "2026/12/16",
    "matched": 300
   },
@@ -4119,7 +4119,7 @@
      "currency": "TWD"
     }
    ],
-   "update": "2026/12/16",
+   "update": "2026/12/17",
    "search_id": "etfSearch",
    "clear_id": "etfClear",
    "noresult_id": "etfNoResult"
@@ -6123,6 +6123,6 @@
    "error": null
   }
  ],
- "generated_at": "2026-12-17 03:58 UTC",
- "generated_tw": "2026-12-17 11:58"
+ "generated_at": "2026-12-17 17:25 UTC",
+ "generated_tw": "2026-12-18 01:25"
 }
