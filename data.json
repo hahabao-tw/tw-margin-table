@@ -488,12 +488,12 @@
      "code": "RSF",
      "ucode": "3529",
      "name": "小型力旺期貨",
-     "ratio": 0.405,
+     "ratio": 0.2025,
      "kind": "mini",
      "mult": 100,
      "price": 3205.0,
      "volume": 4745,
-     "margin": 129803,
+     "margin": 64901,
      "currency": "TWD"
     },
     {
@@ -920,12 +920,12 @@
      "code": "ROF",
      "ucode": "6245",
      "name": "立端期貨",
-     "ratio": 0.2025,
+     "ratio": 0.135,
      "kind": "stock",
      "mult": 2000,
      "price": 128.5,
      "volume": 1476,
-     "margin": 52042,
+     "margin": 34695,
      "currency": "TWD"
     },
     {
@@ -2816,12 +2816,12 @@
      "code": "PIF",
      "ucode": "3529",
      "name": "力旺期貨",
-     "ratio": 0.405,
+     "ratio": 0.2025,
      "kind": "stock",
      "mult": 2000,
      "price": 3210.0,
      "volume": 42,
-     "margin": 2600100,
+     "margin": 1300050,
      "currency": "TWD"
     },
     {
@@ -3785,7 +3785,7 @@
      "currency": "TWD"
     }
    ],
-   "update": "2026/12/17",
+   "update": "2026/12/18",
    "price_date": "2026/12/17",
    "matched": 300
   },
@@ -4119,7 +4119,7 @@
      "currency": "TWD"
     }
    ],
-   "update": "2026/12/17",
+   "update": "2026/12/18",
    "search_id": "etfSearch",
    "clear_id": "etfClear",
    "noresult_id": "etfNoResult"
@@ -5951,42 +5951,42 @@
        "cat": "股價指數期貨類",
        "name": "富時台灣指數",
        "code": "TWN",
-       "margin": 11440,
+       "margin": 11550,
        "currency": "USD"
       },
       {
        "cat": "股價指數期貨類",
        "name": "微型富時台灣指數",
        "code": "MTWN",
-       "margin": 1144,
+       "margin": 1155,
        "currency": "USD"
       },
       {
        "cat": "股價指數期貨類",
        "name": "富時中國A50",
        "code": "CN",
-       "margin": 770,
+       "margin": 781,
        "currency": "USD"
       },
       {
        "cat": "股價指數期貨類",
        "name": "日經指數225",
        "code": "NK",
-       "margin": 2442000,
+       "margin": 2431000,
        "currency": "JPY"
       },
       {
        "cat": "股價指數期貨類",
        "name": "新加坡指數",
        "code": "SG",
-       "margin": 2211,
+       "margin": 2200,
        "currency": "SGD"
       },
       {
        "cat": "股價指數期貨類",
        "name": "富時越南30指數",
        "code": "FVN",
-       "margin": 990,
+       "margin": 979,
        "currency": "USD"
       }
      ]
@@ -5997,42 +5997,42 @@
      "cat": "股價指數期貨類",
      "name": "富時台灣指數",
      "code": "TWN",
-     "margin": 11440,
+     "margin": 11550,
      "currency": "USD"
     },
     {
      "cat": "股價指數期貨類",
      "name": "微型富時台灣指數",
      "code": "MTWN",
-     "margin": 1144,
+     "margin": 1155,
      "currency": "USD"
     },
     {
      "cat": "股價指數期貨類",
      "name": "富時中國A50",
      "code": "CN",
-     "margin": 770,
+     "margin": 781,
      "currency": "USD"
     },
     {
      "cat": "股價指數期貨類",
      "name": "日經指數225",
      "code": "NK",
-     "margin": 2442000,
+     "margin": 2431000,
      "currency": "JPY"
     },
     {
      "cat": "股價指數期貨類",
      "name": "新加坡指數",
      "code": "SG",
-     "margin": 2211,
+     "margin": 2200,
      "currency": "SGD"
     },
     {
      "cat": "股價指數期貨類",
      "name": "富時越南30指數",
      "code": "FVN",
-     "margin": 990,
+     "margin": 979,
      "currency": "USD"
     }
    ],
@@ -6123,6 +6123,6 @@
    "error": null
   }
  ],
- "generated_at": "2026-12-18 03:19 UTC",
- "generated_tw": "2026-12-18 11:19"
+ "generated_at": "2026-12-18 17:03 UTC",
+ "generated_tw": "2026-12-19 01:03"
 }
