@@ -380,12 +380,12 @@
      "code": "QSF",
      "ucode": "8046",
      "name": "小型南電期貨",
-     "ratio": 0.3443,
+     "ratio": 0.22949999999999998,
      "kind": "mini",
      "mult": 100,
      "price": 521.0,
      "volume": 6173,
-     "margin": 17938,
+     "margin": 11957,
      "currency": "TWD"
     },
     {
@@ -764,12 +764,12 @@
      "code": "LYF",
      "ucode": "8046",
      "name": "南電期貨",
-     "ratio": 0.3443,
+     "ratio": 0.22949999999999998,
      "kind": "stock",
      "mult": 2000,
      "price": 518.0,
      "volume": 2374,
-     "margin": 356695,
+     "margin": 237762,
      "currency": "TWD"
     },
     {
@@ -944,12 +944,12 @@
      "code": "OVF",
      "ucode": "6274",
      "name": "台燿期貨",
-     "ratio": 0.3038,
+     "ratio": 0.2025,
      "kind": "stock",
      "mult": 2000,
      "price": 588.0,
      "volume": 1615,
-     "margin": 357269,
+     "margin": 238140,
      "currency": "TWD"
     },
     {
@@ -2012,12 +2012,12 @@
      "code": "VLF",
      "ucode": "8932",
      "name": "智通期貨",
-     "ratio": 0.162,
+     "ratio": 0.243,
      "kind": "stock",
      "mult": 2000,
      "price": 30.65,
      "volume": 228,
-     "margin": 9931,
+     "margin": 14896,
      "currency": "TWD"
     },
     {
@@ -3785,7 +3785,7 @@
      "currency": "TWD"
     }
    ],
-   "update": "2026/12/21",
+   "update": "2026/12/22",
    "price_date": "2026/12/21",
    "matched": 300
   },
@@ -4119,7 +4119,7 @@
      "currency": "TWD"
     }
    ],
-   "update": "2026/12/21",
+   "update": "2026/12/22",
    "search_id": "etfSearch",
    "clear_id": "etfClear",
    "noresult_id": "etfNoResult"
@@ -4137,49 +4137,49 @@
        "cat": "股價指數期貨類",
        "name": "小型那斯達克指數",
        "code": "NQ",
-       "margin": 48454,
+       "margin": 48369,
        "currency": "USD"
       },
       {
        "cat": "股價指數期貨類",
        "name": "微型那斯達克指數",
        "code": "MNQ",
-       "margin": 4846,
+       "margin": 4837,
        "currency": "USD"
       },
       {
        "cat": "股價指數期貨類",
        "name": "小型S&P 500指數",
        "code": "ES",
-       "margin": 28264,
+       "margin": 28278,
        "currency": "USD"
       },
       {
        "cat": "股價指數期貨類",
        "name": "微型S&P 500指數",
        "code": "MES",
-       "margin": 2826,
+       "margin": 2829,
        "currency": "USD"
       },
       {
        "cat": "股價指數期貨類",
        "name": "小型羅素2000",
        "code": "RTY",
-       "margin": 11768,
+       "margin": 11786,
        "currency": "USD"
       },
       {
        "cat": "股價指數期貨類",
        "name": "微型小羅素2000",
        "code": "M2K",
-       "margin": 1177,
+       "margin": 1179,
        "currency": "USD"
       },
       {
        "cat": "股價指數期貨類",
        "name": "日經225",
        "code": "CNK",
-       "margin": 29084,
+       "margin": 29013,
        "currency": "USD"
       }
      ]
@@ -4305,49 +4305,49 @@
      "cat": "股價指數期貨類",
      "name": "小型那斯達克指數",
      "code": "NQ",
-     "margin": 48454,
+     "margin": 48369,
      "currency": "USD"
     },
     {
      "cat": "股價指數期貨類",
      "name": "微型那斯達克指數",
      "code": "MNQ",
-     "margin": 4846,
+     "margin": 4837,
      "currency": "USD"
     },
     {
      "cat": "股價指數期貨類",
      "name": "小型S&P 500指數",
      "code": "ES",
-     "margin": 28264,
+     "margin": 28278,
      "currency": "USD"
     },
     {
      "cat": "股價指數期貨類",
      "name": "微型S&P 500指數",
      "code": "MES",
-     "margin": 2826,
+     "margin": 2829,
      "currency": "USD"
     },
     {
      "cat": "股價指數期貨類",
      "name": "小型羅素2000",
      "code": "RTY",
-     "margin": 11768,
+     "margin": 11786,
      "currency": "USD"
     },
     {
      "cat": "股價指數期貨類",
      "name": "微型小羅素2000",
      "code": "M2K",
-     "margin": 1177,
+     "margin": 1179,
      "currency": "USD"
     },
     {
      "cat": "股價指數期貨類",
      "name": "日經225",
      "code": "CNK",
-     "margin": 29084,
+     "margin": 29013,
      "currency": "USD"
     },
     {
@@ -4469,14 +4469,14 @@
        "cat": "股價指數期貨類",
        "name": "小道瓊",
        "code": "YM",
-       "margin": 16416,
+       "margin": 16440,
        "currency": "USD"
       },
       {
        "cat": "股價指數期貨類",
        "name": "微型小道瓊",
        "code": "MYM",
-       "margin": 1642,
+       "margin": 1645,
        "currency": "USD"
       }
      ]
@@ -4621,14 +4621,14 @@
      "cat": "股價指數期貨類",
      "name": "小道瓊",
      "code": "YM",
-     "margin": 16416,
+     "margin": 16440,
      "currency": "USD"
     },
     {
      "cat": "股價指數期貨類",
      "name": "微型小道瓊",
      "code": "MYM",
-     "margin": 1642,
+     "margin": 1645,
      "currency": "USD"
     },
     {
@@ -4867,21 +4867,21 @@
        "cat": "金屬能源類",
        "name": "黃金",
        "code": "GC",
-       "margin": 24275,
+       "margin": 23998,
        "currency": "USD"
       },
       {
        "cat": "金屬能源類",
        "name": "小型黃金",
        "code": "QO",
-       "margin": 12138,
+       "margin": 11999,
        "currency": "USD"
       },
       {
        "cat": "金屬能源類",
        "name": "微型黃金",
        "code": "MGC",
-       "margin": 2428,
+       "margin": 2401,
        "currency": "USD"
       },
       {
@@ -4909,84 +4909,84 @@
        "cat": "金屬能源類",
        "name": "白銀",
        "code": "SI",
-       "margin": 21355,
+       "margin": 20942,
        "currency": "USD"
       },
       {
        "cat": "金屬能源類",
        "name": "微型白銀",
        "code": "SIL",
-       "margin": 4272,
+       "margin": 4189,
        "currency": "USD"
       },
       {
        "cat": "金屬能源類",
        "name": "白金",
        "code": "PL",
-       "margin": 5812,
+       "margin": 5790,
        "currency": "USD"
       },
       {
        "cat": "金屬能源類",
        "name": "鈀金",
        "code": "PA",
-       "margin": 9092,
+       "margin": 9050,
        "currency": "USD"
       },
       {
        "cat": "金屬能源類",
        "name": "輕原油",
        "code": "CL",
-       "margin": 7730,
+       "margin": 7834,
        "currency": "USD"
       },
       {
        "cat": "金屬能源類",
        "name": "小輕原油",
        "code": "QM",
-       "margin": 3876,
+       "margin": 3929,
        "currency": "USD"
       },
       {
        "cat": "金屬能源類",
        "name": "微型輕原油",
        "code": "MCL",
-       "margin": 776,
+       "margin": 786,
        "currency": "USD"
       },
       {
        "cat": "金屬能源類",
        "name": "天然氣",
        "code": "NG",
-       "margin": 4437,
+       "margin": 4425,
        "currency": "USD"
       },
       {
        "cat": "金屬能源類",
        "name": "小型天然氣",
        "code": "QG",
-       "margin": 1115,
+       "margin": 1111,
        "currency": "USD"
       },
       {
        "cat": "金屬能源類",
        "name": "無鉛汽油",
        "code": "RB",
-       "margin": 8093,
+       "margin": 8110,
        "currency": "USD"
       },
       {
        "cat": "金屬能源類",
        "name": "熱燃油",
        "code": "HO",
-       "margin": 11479,
+       "margin": 11413,
        "currency": "USD"
       },
       {
        "cat": "金屬能源類",
        "name": "布蘭特原油",
        "code": "BZ",
-       "margin": 9671,
+       "margin": 9831,
        "currency": "USD"
       }
      ]
@@ -4997,21 +4997,21 @@
      "cat": "金屬能源類",
      "name": "黃金",
      "code": "GC",
-     "margin": 24275,
+     "margin": 23998,
      "currency": "USD"
     },
     {
      "cat": "金屬能源類",
      "name": "小型黃金",
      "code": "QO",
-     "margin": 12138,
+     "margin": 11999,
      "currency": "USD"
     },
     {
      "cat": "金屬能源類",
      "name": "微型黃金",
      "code": "MGC",
-     "margin": 2428,
+     "margin": 2401,
      "currency": "USD"
     },
     {
@@ -5039,84 +5039,84 @@
      "cat": "金屬能源類",
      "name": "白銀",
      "code": "SI",
-     "margin": 21355,
+     "margin": 20942,
      "currency": "USD"
     },
     {
      "cat": "金屬能源類",
      "name": "微型白銀",
      "code": "SIL",
-     "margin": 4272,
+     "margin": 4189,
      "currency": "USD"
     },
     {
      "cat": "金屬能源類",
      "name": "白金",
      "code": "PL",
-     "margin": 5812,
+     "margin": 5790,
      "currency": "USD"
     },
     {
      "cat": "金屬能源類",
      "name": "鈀金",
      "code": "PA",
-     "margin": 9092,
+     "margin": 9050,
      "currency": "USD"
     },
     {
      "cat": "金屬能源類",
      "name": "輕原油",
      "code": "CL",
-     "margin": 7730,
+     "margin": 7834,
      "currency": "USD"
     },
     {
      "cat": "金屬能源類",
      "name": "小輕原油",
      "code": "QM",
-     "margin": 3876,
+     "margin": 3929,
      "currency": "USD"
     },
     {
      "cat": "金屬能源類",
      "name": "微型輕原油",
      "code": "MCL",
-     "margin": 776,
+     "margin": 786,
      "currency": "USD"
     },
     {
      "cat": "金屬能源類",
      "name": "天然氣",
      "code": "NG",
-     "margin": 4437,
+     "margin": 4425,
      "currency": "USD"
     },
     {
      "cat": "金屬能源類",
      "name": "小型天然氣",
      "code": "QG",
-     "margin": 1115,
+     "margin": 1111,
      "currency": "USD"
     },
     {
      "cat": "金屬能源類",
      "name": "無鉛汽油",
      "code": "RB",
-     "margin": 8093,
+     "margin": 8110,
      "currency": "USD"
     },
     {
      "cat": "金屬能源類",
      "name": "熱燃油",
      "code": "HO",
-     "margin": 11479,
+     "margin": 11413,
      "currency": "USD"
     },
     {
      "cat": "金屬能源類",
      "name": "布蘭特原油",
      "code": "BZ",
-     "margin": 9671,
+     "margin": 9831,
      "currency": "USD"
     }
    ],
@@ -5472,7 +5472,7 @@
        "cat": "外匯債券類",
        "name": "英國長債",
        "code": "FLG",
-       "margin": 1981,
+       "margin": 1956,
        "currency": "英鎊"
       }
      ]
@@ -5490,7 +5490,7 @@
      "cat": "外匯債券類",
      "name": "英國長債",
      "code": "FLG",
-     "margin": 1981,
+     "margin": 1956,
      "currency": "英鎊"
     }
    ],
@@ -5951,14 +5951,14 @@
        "cat": "股價指數期貨類",
        "name": "富時台灣指數",
        "code": "TWN",
-       "margin": 12210,
+       "margin": 12100,
        "currency": "USD"
       },
       {
        "cat": "股價指數期貨類",
        "name": "微型富時台灣指數",
        "code": "MTWN",
-       "margin": 1221,
+       "margin": 1210,
        "currency": "USD"
       },
       {
@@ -5972,7 +5972,7 @@
        "cat": "股價指數期貨類",
        "name": "日經指數225",
        "code": "NK",
-       "margin": 2530000,
+       "margin": 2541000,
        "currency": "JPY"
       },
       {
@@ -5986,7 +5986,7 @@
        "cat": "股價指數期貨類",
        "name": "富時越南30指數",
        "code": "FVN",
-       "margin": 968,
+       "margin": 957,
        "currency": "USD"
       }
      ]
@@ -5997,14 +5997,14 @@
      "cat": "股價指數期貨類",
      "name": "富時台灣指數",
      "code": "TWN",
-     "margin": 12210,
+     "margin": 12100,
      "currency": "USD"
     },
     {
      "cat": "股價指數期貨類",
      "name": "微型富時台灣指數",
      "code": "MTWN",
-     "margin": 1221,
+     "margin": 1210,
      "currency": "USD"
     },
     {
@@ -6018,7 +6018,7 @@
      "cat": "股價指數期貨類",
      "name": "日經指數225",
      "code": "NK",
-     "margin": 2530000,
+     "margin": 2541000,
      "currency": "JPY"
     },
     {
@@ -6032,7 +6032,7 @@
      "cat": "股價指數期貨類",
      "name": "富時越南30指數",
      "code": "FVN",
-     "margin": 968,
+     "margin": 957,
      "currency": "USD"
     }
    ],
@@ -6123,6 +6123,6 @@
    "error": null
   }
  ],
- "generated_at": "2026-12-22 04:55 UTC",
- "generated_tw": "2026-12-22 12:55"
+ "generated_at": "2026-12-22 18:28 UTC",
+ "generated_tw": "2026-12-23 02:28"
 }
